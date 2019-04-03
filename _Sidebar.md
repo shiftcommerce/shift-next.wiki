@@ -1,3 +1,3 @@
-### Integrations
+### Service Integrations
 
 * [PayPal Integration](https://github.com/shiftcommerce/matalan-rails-site/wiki/PayPal-integration)
