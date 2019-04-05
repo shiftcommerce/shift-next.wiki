@@ -4,7 +4,7 @@ The PayPal integration is divided into two, that is, the client-side and server-
 
 ### Client-side Integration
 
-The client-side integration involves logic the PayPal button in `Checkout 1 - Payment Method`. The logic for rendering the button is located in `./src/objects/paypal-button.js` - in the `shift-react-components` package.
+The client-side integration involves logic for rendering the PayPal button in `Checkout 1 - Payment Method`. The logic for rendering the button is located in `./src/objects/paypal-button.js` - in the `shift-react-components` package.
 
 For the integration to work, the `PAYPAL_CLIENT_ID` environment variable needs to be set. This is required when loading the PayPal SDK script - 
 
