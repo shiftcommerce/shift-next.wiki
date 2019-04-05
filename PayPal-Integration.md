@@ -20,5 +20,5 @@ In order for the server-side integration to work, these environment variables ne
 
 The process of updating the order total in PayPal occurs in `Checkout step 3 - Shipping Method` after the customer has selected their desired shipping method and clicked the `Review Your Order` button.
 
-When the request to update the total is successful, the customer is then redirected to `Checkout step 5 - Review & Submit` were they can review all the information associated with their order, eg. `shippingAddress` etc. When the `Place Order` button is clicked, the process of authorising the order in PayPal is initiated and when successful, a payment transaction is created as part of the order creation process in the Platform.
+When the request to update the total is successful, the customer is then redirected to `Checkout step 5 - Review & Submit` were they can review all the information associated with their order, eg. `shippingAddress` etc. When the `Place Order` button is clicked, the process of authorising the order in PayPal is initiated and when successful, a payment transaction is created as part of the order creation process in the Platform (logic handled in `./src/express/order-handler.js` - in the `shift-next` package). 
 
