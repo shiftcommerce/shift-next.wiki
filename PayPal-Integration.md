@@ -1,6 +1,6 @@
 ## Overview
 
-The PayPal integration is divided into two, that is, the client-side and server-side integrations. Both these integrations use version 2 of the PayPal API.
+The PayPal integration is divided into two, that is, the client-side and server-side integrations. Both these integrations use [version 2 of the PayPal API](https://developer.paypal.com/docs/api/orders/v2/).
 
 ### Client-side Integration
 
